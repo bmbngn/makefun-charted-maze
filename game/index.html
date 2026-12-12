@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHARTED — Atlas of the Shifting Maze</title>
+<meta name="description" content="A complete maze game: 36 charts across 6 worlds, 6 modes, boss Wardens, keys and gates, and a map that fills as you explore. Every run timed and step-counted.">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #16202e;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #game {
+    position: fixed;
+    inset: 0;
+    display: block;
+    touch-action: none;
+    outline: none;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0"
+  aria-label="CHARTED, Atlas of the Shifting Maze. Move with arrow keys or WASD, or click a cell to walk there. Reach the glowing exit gate; gather keys and seals; avoid the wardens."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
